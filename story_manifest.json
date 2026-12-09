@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "total_size_mb": 5.5,
+  "images": [
+    { "id": "chapter_1_header", "file": "1.webp", "sha256": "" },
+    { "id": "chapter_2_header", "file": "2.webp", "sha256": "" },
+    { "id": "chapter_3_header", "file": "3.webp", "sha256": "" },
+    { "id": "chapter_4_header", "file": "4.webp", "sha256": "" },
+    { "id": "chapter_5_header", "file": "5.webp", "sha256": "" },
+    { "id": "chapter_1_slide_1", "file": "6.webp", "sha256": "" },
+    { "id": "chapter_1_slide_2", "file": "7.webp", "sha256": "" },
+    { "id": "chapter_1_slide_3", "file": "8.webp", "sha256": "" },
+    { "id": "chapter_2_slide_1", "file": "9.webp", "sha256": "" },
+    { "id": "chapter_2_slide_2", "file": "10.webp", "sha256": "" },
+    { "id": "chapter_3_slide_1", "file": "11.webp", "sha256": "" },
+    { "id": "chapter_3_slide_2", "file": "12.webp", "sha256": "" },
+    { "id": "chapter_4_slide_1", "file": "13.webp", "sha256": "" },
+    { "id": "chapter_4_slide_2", "file": "14.webp", "sha256": "" },
+    { "id": "chapter_5_slide_1", "file": "15.webp", "sha256": "" },
+    { "id": "chapter_5_slide_2", "file": "16.webp", "sha256": "" },
+    { "id": "enemy_patrol_sentry", "file": "17.webp", "sha256": "" },
+    { "id": "enemy_shadow_chaser", "file": "18.webp", "sha256": "" },
+    { "id": "enemy_phase_guardian", "file": "19.webp", "sha256": "" },
+    { "id": "trap_spike", "file": "20.webp", "sha256": "" },
+    { "id": "trap_laser_gate", "file": "21.webp", "sha256": "" },
+    { "id": "portal_star_rift", "file": "22.webp", "sha256": "" },
+    { "id": "boss_1", "file": "23.webp", "sha256": "" },
+    { "id": "boss_2", "file": "24.webp", "sha256": "" },
+    { "id": "boss_3", "file": "25.webp", "sha256": "" },
+    { "id": "boss_4", "file": "26.webp", "sha256": "" },
+    { "id": "boss_5", "file": "27.webp", "sha256": "" }
+  ]
+}
